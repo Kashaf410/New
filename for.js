@@ -6,3 +6,4 @@ for(i=0; i<=10; i++)
         }
     console.log(i);
 }
+add 1 line
